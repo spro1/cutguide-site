@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CutGuide Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+         line-height: 1.7; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2.2em; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border: 1px solid #8884; padding: 8px 10px; text-align: left; vertical-align: top; }
+  .meta { color: #888; font-size: 0.9rem; }
+  .key { border-left: 4px solid #FF7B2E; padding: 4px 14px; margin: 20px 0; }
+</style>
+</head>
+<body>
+
+<p class="meta"><a href="privacy.html">한국어</a> · English</p>
+<h1>CutGuide Privacy Policy</h1>
+<p class="meta">Effective date: November 27, 2026</p>
+
+<p>CutGuide ("the developer") provides the Android app "CutGuide"
+(package name com.cutguide.camera, "the app") and handles information as described below.</p>
+
+<div class="key">
+  <p><strong>Your photos and camera feed never leave your device.</strong>
+  The app has no server and does not send photos or the camera view to the developer or to anyone else.</p>
+</div>
+
+<h2>1. Information processed only on your device</h2>
+<p>The following information is processed and stored only on your device and is never sent anywhere.</p>
+<table>
+  <tr><th>Information</th><th>Purpose</th><th>Retention</th></tr>
+  <tr><td>Live camera feed</td><td>Showing the preview, finding where the subject is, composition guidance</td><td>Held in memory only while a frame is processed; never stored</td></tr>
+  <tr><td>On-screen position of faces, body pose (joint positions) and objects</td><td>Working out guide lines and hints</td><td>Held in memory only while a frame is processed; never stored</td></tr>
+  <tr><td>A single camera frame for AI advice (only if you turn AI advice on, on supported devices)</td><td>Generating one sentence of scene advice with the on-device AI model (Gemini Nano)</td><td>Discarded right after on-device processing; never stored or sent</td></tr>
+  <tr><td>Reference photo (only one you pick yourself)</td><td>Shown over the camera view to help you match a composition</td><td>Displayed only; not copied, stored or sent. The app does not access any other photo</td></tr>
+  <tr><td>Photos you take</td><td>Saved to your gallery</td><td>Kept in your device gallery (DCIM/CutGuide) until you delete them</td></tr>
+  <tr><td>Shooting history (time taken, mode, guide lines, composition score, type of hint)</td><td>Shown on the app's Gallery screen</td><td>Kept in app storage until you delete it or uninstall the app</td></tr>
+  <tr><td>App settings</td><td>Remembering your settings</td><td>Until you uninstall the app</td></tr>
+</table>
+<p>Face and body-pose detection is used only to work out where and how a person stands in the frame. It does not identify anyone,
+and no facial features or biometric data are stored or sent. The app does not write location data into photos.</p>
+
+<h2>2. Information sent off the device</h2>
+<p>The developer does not collect usage statistics or crash reports. However, Google ML Kit, which the app uses to detect faces, poses and objects,
+sends the following to Google for diagnostics and usage analytics.</p>
+<table>
+  <tr><th>Data sent</th><th>Purpose</th></tr>
+  <tr><td>Device information (manufacturer, model, OS version), app information (package name, app version), a per-installation identifier,
+  and feature activity such as processing time, image format and resolution, and error codes</td><td>Diagnostics and usage analytics for ML Kit features</td></tr>
+</table>
+<p>This data contains no photos, camera frames or face data. It is encrypted in transit (HTTPS), and Google does not pass it to third parties.
+See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details. This data may be processed on servers outside your country.</p>
+
+<h2>3. Analytics and advertising</h2>
+<p>The app uses no separate analytics or advertising tools and does not collect the advertising ID. The app shows no ads.</p>
+
+<h2>4. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Use</th></tr>
+  <tr><td>Camera (required)</td><td>Taking photos and live composition guidance. Requested the first time you open the camera.</td></tr>
+  <tr><td>Internet, network state</td><td>The ML Kit diagnostics in section 2, and letting Google system services download the on-device AI model the first time you turn on AI advice on a supported device. Photos and the camera view are never sent; shooting and guidance work offline.</td></tr>
+</table>
+<p>The app does not request location, storage, microphone or contacts permissions.</p>
+
+<h2>5. Sharing and sale</h2>
+<p>The developer does not share or sell your information. The data in section 2 goes to Google to operate ML Kit; the developer does not receive it.</p>
+
+<h2>6. Deleting your information</h2>
+<ul>
+  <li>Photos: delete them in your gallery app or on the app's Gallery screen.</li>
+  <li>Shooting history and settings: delete entries on the Gallery screen, or uninstall the app to remove everything.</li>
+  <li>The app has no sign-up or accounts, so the developer holds no account data about you.</li>
+</ul>
+
+<h2>7. Your rights</h2>
+<p>Because the developer does not hold personal data about you, there is nothing for the developer to access, correct or delete on request.
+Questions about the ML Kit data in section 2 can be directed to Google through the links above. You can also contact the developer at the address below.</p>
+
+<h2>8. Children</h2>
+<p>The app is not directed at children under 14 (or the minimum age in your country, such as 13 in the United States or 16 in parts of the EU),
+and the developer does not knowingly collect children's personal information.</p>
+
+<h2>9. Changes</h2>
+<p>If this policy changes, the new version and its effective date will be posted on this page.</p>
+
+<h2>10. Contact</h2>
+<p>Developer: CutGuide<br>
+Email: <a href="mailto:dev.yskim7@gmail.com">dev.yskim7@gmail.com</a></p>
+
+</body>
+</html>
